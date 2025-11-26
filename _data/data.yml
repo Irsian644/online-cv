@@ -1,0 +1,176 @@
+#
+# Be aware that even a small syntax error here can lead to failures in output.
+#
+
+sidebar:
+  position: right # position of the sidebar : left or right
+  about: True # set to False or comment line if you want to remove the "how to use?" in the sidebar
+  education: True # set to False if you want education in main section instead of in sidebar
+
+  # Profile information
+  name: Irsian Hashorva
+  tagline: Student & Programues
+  avatar: profile.png #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
+
+  # Sidebar links
+  email: irsian.hashorva@gmail.com
+  phone: 0693194206
+  timezone: Europe/Tirane # Enter your timezone, e.g., America/Havana, Africa/Casablanca, America/North_Dakota/Center
+  citizenship: Tirane, Albania
+  website: # Include the full website URL, including "http://" or "https://".
+  linkedin: 
+  xing: 
+  github: 
+  telegram: # add your nickname without '@' sign
+  gitlab:
+  bitbucket:
+  bluesky: # Specify your full Bluesky handle
+  twitter: 
+  stack-overflow: # Number/Username, e.g. 123456/alandoe
+  codewars:
+  goodreads: # Number-Username, e.g. 123456-alandoe
+  mastodon: # Please include your full Mastodon link here.
+  hackerrank: # Please provide your HackerRank username.
+  leetcode: # Please provide your LeetCode username.
+  pdf: # Add a PDF link here if you want to include a PDF custom version in your resume.
+
+  languages:
+    title: Gjuhët
+    info:
+    - idiom: Anglisht
+      level: B2
+
+    - idiom: Gjermanisht
+      level: A1
+
+  interests:
+    title: Interesat
+    info:
+    - item: Leximi
+      link:
+
+    - item: Dizajn Grafik
+      link:
+
+    - item: Sporte (Futboll, Basketboll)
+      link:
+
+
+career-profile:
+  title: Profili i Karrierës
+  summary: |
+    Jam një student i motivuar dhe ambicioz me aftësi të forta në programim, zgjidhjen e problemeve dhe udhëheqjen e projekteve. 
+    Aktualisht studioj në shkollën profesionale të mesme Hermann Gmeiner dhe kam arritur rezultate të shkëlqyera akademike, 
+    duke përfshirë një certifikatë ekselence gjatë arsimimit tim 9-vjeçar në Kongresi i Lushnjes.
+    
+    Jam i pasionuar për teknologjinë, matematikën dhe mësimin e vazhdueshëm. Më pëlqen të punoj në sfidat e programimit, 
+    projektet e zhvillimit personal dhe të marr pjesë në garat akademike.
+education:
+  title: Arsimimi
+  info:
+  - degree: Shkolla Profesionale e Mesme
+    university: "Hermann Gmeiner"
+    time: Viti 3 - Aktualisht
+    details: |
+      Arsimim teknik me fokus në programim, matematikë, IT dhe zhvillim profesional.
+  - degree: Shkolla 9-Vjeçare
+    university: "Kongresi i Lushnjes"
+    time: Përfunduar me nota të shkëlqyera
+    details: |
+      Marrë Certifikatë Ekselence.
+
+experiences:
+  title: Përvojat
+  info:
+  - role: Front End Developer
+    time: 3 muaj
+    company: PROTIK
+    details: |
+      Përgjegjës për zhvillimin e faqeve web dhe përdoruesve.
+      Punova me teknologji moderne front-end për të krijuar interfejsa të përdoruesit.
+  - role: Tech Support
+    time: 1 muaj
+    company: DELOITTE
+    details: |
+      Ofruar mbështetje teknike për klientët dhe zgjidhje për problemet teknike.
+      Asistova në menaxhimin e sistemeve dhe komunikimin me klientët.
+  - role: Olimpiada e Programimit – Pjesëmarrës
+    time: Raundi 2
+    company: Shqipëria
+    details: |
+      Kam marrë pjesë në olimpiadën kombëtare të programimit.
+      Kam demonstruar logjikë të fortë, algoritme dhe aftësi në C++/Python.
+  - role: Olimpiada e Matematikës – Pjesëmarrës
+    time: Raundi 1
+    company: Shqipëria
+    details: |
+      Kam marrë pjesë në olimpiadën kombëtare të matematikës.
+      Kam treguar të menduar analitik dhe aftësi në zgjidhjen e problemeve.
+
+certifications:
+  title: Certifikatat
+  list:
+  - name: Certifikatë Ekselence
+    start: 
+    end:
+    organization: Shkolla Kongresi i Lushnjes
+    credentialid: 
+    credentialurl: 
+    credentialname: 
+    details: |
+      Dhënë për performancë të shkëlqyer akademike dhe rezultate të shkëlqyera të përgjithshme.
+
+projects:
+  title: Projektet
+  intro: >
+    Këtu janë fushat në të cilat po punoj ose jam i interesuar:
+  assignments:
+  - title: Aplikacione Python
+    link: "#"
+    tagline: "Aplikacione të vogla në Python (automatizim, mjete, ushtrime)"
+
+  - title: Zgjidhja e Problemeve në C++
+    link: "#"
+    tagline: "Projekte zgjidhjeje problemesh në C++ (detyra programimi konkurrues)"
+
+  - title: Faqet Web HTML
+    link: "#"
+    tagline: "Faqe web bazë HTML (faqe profili personal, dizajne të thjeshta)"
+
+oss:
+  title: Kontributet OSS
+  intro: >
+    Aktualisht nuk kam kontribute në burim të hapur, por po mësoj aktivisht dhe shpresoj të kontribuoj në projekte të vogla në të ardhmen.
+  contributions: []
+
+publications:
+  title: Botimet
+  intro: |
+    Asnjë ende — ky seksion mund të shtohet më vonë nëse është e nevojshme (projekte, artikuj, punime shkollore, etj.)
+  papers: []
+
+recommendations:
+  title: Rekomandimet
+  list: []
+
+skills:
+  title: Aftësitë &amp; Përvojat
+
+  toolset:
+  - name: C++
+    level: 85%
+
+  - name: Python
+    level: 80%
+
+  - name: HTML
+    level: 75%
+
+  - name: Menaxhimi i Projekteve
+    level: 70%
+
+  - name: Udhëheqja
+    level: 70%
+
+footer: >
+  Designed with <i class="fas fa-heart"></i> by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Xiaoying Riley</a>
